@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --bg-pitch: #090d16;
+  --bg-surface: #111827;
+  --accent-grass: #22c55e;
+  --accent-gold: #f59e0b;
+}
+
+body {
+  background-color: #050811;
+  color: #f8fafc;
+  font-family: "Be Vietnam Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+/* Light Mode Support (giu nguyen do ruc cua The FIFA & Story 9:16 ben trong .fifa-card-preserve) */
+html.light body {
+  background-color: #eef2f6;
+  color: #0f172a;
+}
+
+html.light .app-shell-container {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+html.light .app-header-bar,
+html.light .app-bottom-nav {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  border-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+html.light main :where(.bg-slate-900, .bg-slate-900\/90, .bg-slate-900\/80, .bg-slate-900\/70, .bg-slate-900\/60):not(.fifa-card-preserve):not(.fifa-card-preserve *) {
+  background-color: #ffffff !important;
+}
+
+html.light main :where(.bg-slate-950, .bg-slate-950\/90, .bg-slate-950\/85):not(.fifa-card-preserve):not(.fifa-card-preserve *) {
+  background-color: #f1f5f9 !important;
+}
+
+html.light main :where(.bg-slate-800, .bg-slate-800\/70):not(.fifa-card-preserve):not(.fifa-card-preserve *) {
+  background-color: #e2e8f0 !important;
+}
+
+html.light main :where(.border-slate-800, .border-slate-800\/80, .border-slate-700, .border-slate-700\/80):not(.fifa-card-preserve):not(.fifa-card-preserve *) {
+  border-color: #cbd5e1 !important;
+}
+
+html.light main :where(.text-white, .text-slate-100, .text-slate-200):not(.fifa-card-preserve):not(.fifa-card-preserve *):not(.bg-emerald-500):not(.bg-rose-500) {
+  color: #0f172a !important;
+}
+
+html.light main :where(.text-slate-300, .text-slate-400):not(.fifa-card-preserve):not(.fifa-card-preserve *) {
+  color: #475569 !important;
+}
+
+html.light .app-header-bar .text-white,
+html.light .app-header-bar .text-slate-300 {
+  color: #0f172a !important;
+}
+
+html.light .app-header-bar select {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #b45309 !important;
+}
+
+html.light main :where(input, select, textarea):not(.fifa-card-preserve *) {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
