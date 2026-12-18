@@ -3,7 +3,7 @@
 import React, { Suspense, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Building2, Lock, Phone, ShieldCheck, Sparkles, User } from "lucide-react";
-import { useAppState } from "@/lib/auth-context";
+import { useAppState } from "@/shared/auth-context";
 
 const PLAYER_ACCOUNTS = [
   {

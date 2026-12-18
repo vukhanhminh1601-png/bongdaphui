@@ -19,10 +19,10 @@ import type {
   DayType,
   PitchRecord,
   PitchType,
-} from "@/core/types";
-import { checkPitchAvailability } from "@/core/venues";
-import { useAppState } from "@/lib/auth-context";
-import { formatVnd, PITCH_TIME_SLOTS } from "@/lib/mock-data";
+} from "@/shared/types";
+import { checkPitchAvailability } from "@/features/venues-booking/venues";
+import { useAppState } from "@/shared/auth-context";
+import { formatVnd, PITCH_TIME_SLOTS } from "@/shared/mock-data";
 
 export default function OwnerPortalPage() {
   const {

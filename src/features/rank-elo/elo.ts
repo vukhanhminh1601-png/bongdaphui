@@ -1,4 +1,4 @@
-import type { MatchType, RankTier } from "../types";
+import type { MatchType, RankTier } from "@/shared/types";
 
 export const DEFAULT_CLUB_ELO = 1000;
 

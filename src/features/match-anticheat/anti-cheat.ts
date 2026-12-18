@@ -1,4 +1,4 @@
-import type { MatchStatus, VoteType } from "../types";
+import type { MatchStatus, VoteType } from "@/shared/types";
 
 export const MIN_GOING_PLAYERS_PER_CLUB = 7;
 export const MAX_RANKED_MATCHES_PER_PAIR_PER_MONTH = 2;

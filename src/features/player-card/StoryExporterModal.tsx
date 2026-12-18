@@ -3,7 +3,7 @@
 import React, { useRef, useState } from "react";
 import { toPng } from "html-to-image";
 import { Check, Download, Flame, Trophy, X } from "lucide-react";
-import { formatMatchDateTime, getCostSplitLabel } from "@/lib/mock-data";
+import { formatMatchDateTime, getCostSplitLabel } from "@/shared/mock-data";
 import { FifaPlayerCard, type FifaPlayerCardProps } from "./FifaPlayerCard";
 
 interface MatchPosterData {

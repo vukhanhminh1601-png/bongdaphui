@@ -16,19 +16,19 @@ import type {
   BookingPurpose,
   CostSplitType,
   PitchRecord,
-} from "@/core/types";
+} from "@/shared/types";
 import {
   checkPitchAvailability,
   filterVenuesByRadius,
   SUPPORTED_RADIUS_KM,
-} from "@/core/venues";
-import { useAppState } from "@/lib/auth-context";
+} from "@/features/venues-booking/venues";
+import { useAppState } from "@/shared/auth-context";
 import {
   COST_SPLIT_OPTIONS,
   formatVnd,
   PITCH_TIME_SLOTS,
   SAMPLE_LOCATIONS,
-} from "@/lib/mock-data";
+} from "@/shared/mock-data";
 
 export default function VenuesPage() {
   const router = useRouter();

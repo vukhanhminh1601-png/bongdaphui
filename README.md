@@ -62,27 +62,26 @@
 
 ```text
 bongdaphui/
-├── db/
+├── db/                             # Database Schema & Seed Data
 │   ├── schema.sql                  # Schema PostgreSQL 15 bảng + Indexes + Functions GPS & 7v7/11v11
 │   └── seed.sql                    # Dữ liệu mẫu: 1 mùa giải, 2 cụm sân, 2 CLB, 14 cầu thủ + 2 chủ sân
-├── src/
-│   ├── app/
-│   │   ├── page.tsx                # Thẻ cầu thủ FIFA Online + Tùy biến & Xuất Story 9:16
-│   │   ├── login/page.tsx          # Đăng nhập tách 2 vai trò: Cầu thủ & Chủ sân
-│   │   ├── clubs/page.tsx          # Quản lý đa CLB (1 Captain + OTP) & Gọi người ngoài
-│   │   ├── matches/page.tsx        # Bảng kèo ghép đối (9 loại kèo + Rank dropdown có logo)
-│   │   ├── matches/[id]/page.tsx   # Điểm danh 1 chạm, Anti-Cheat, VietQR sau trận & Vote MVP
-│   │   ├── venues/page.tsx         # Quét sân GPS 2–10km & Đặt sân (Tìm đối / Đã có đối / Nội bộ)
-│   │   ├── owner/page.tsx          # Cổng quản lý riêng cho Chủ sân (9 ca, giá mặc định, ảnh sân)
-│   │   ├── notifications/page.tsx  # Trung tâm thông báo Elo, OVR & phản hồi lịch đấu
-│   │   └── settings/page.tsx       # Dark/Light Mode, Đổi Avatar & Đổi Mật khẩu
-│   ├── components/
-│   │   ├── layout/AppShell.tsx     # Mobile shell phân luồng Cầu thủ / Chủ sân & Push Alert Banner
-│   │   ├── player-card/            # FifaPlayerCard.tsx & StoryExporterModal.tsx
-│   │   └── rank/                   # RankBallIcon.tsx (Cúp Vàng Cao Thủ) & RankSelectDropdown.tsx
-│   ├── core/                       # Pure Business Logic (Elo, Anti-Cheat, Player Stats, VietQR, Venues)
-│   └── lib/                        # Mock data đồng bộ seed.sql & AppStateProvider Context
-└── tests/                          # Unit tests (Vitest) cho toàn bộ 5 Core Engines
+└── src/
+    ├── app/                        # Routing các màn hình Next.js App Router
+    │   ├── page.tsx                # Thẻ cầu thủ FIFA Online + Tùy biến & Xuất Story 9:16
+    │   ├── login/page.tsx          # Đăng nhập tách 2 vai trò: Cầu thủ & Chủ sân
+    │   ├── clubs/page.tsx          # Quản lý đa CLB (1 Captain + OTP) & Gọi người ngoài
+    │   ├── matches/page.tsx        # Bảng kèo ghép đối (9 loại kèo + Rank dropdown có logo)
+    │   ├── matches/[id]/page.tsx   # Điểm danh 1 chạm, Anti-Cheat, VietQR sau trận & Vote MVP
+    │   ├── venues/page.tsx         # Quét sân GPS 2–10km & Đặt sân (Tìm đối / Đã có đối / Nội bộ)
+    │   ├── owner/page.tsx          # Cổng quản lý riêng cho Chủ sân (9 ca, giá mặc định, ảnh sân)
+    │   ├── notifications/page.tsx  # Trung tâm thông báo Elo, OVR & phản hồi lịch đấu
+    │   └── settings/page.tsx       # Dark/Light Mode, Đổi Avatar & Đổi Mật khẩu
+    ├── features/                   # Gom chung Logic + UI + Unit Test theo từng tính năng
+    │   ├── player-card/            # Thẻ FIFA: player-stats.ts, FifaPlayerCard.tsx, StoryExporterModal.tsx, test
+    │   ├── rank-elo/               # Rank & Elo: elo.ts, RankBallIcon.tsx, RankSelectDropdown.tsx, test
+    │   ├── match-anticheat/        # Trận đấu, Anti-Cheat & VietQR: anti-cheat.ts, vietqr.ts, tests
+    │   └── venues-booking/         # Quét sân GPS & Khóa chéo 7↔11: venues.ts, test
+    └── shared/                     # Dùng chung toàn app: types.ts, mock-data.ts, auth-context.tsx, AppShell.tsx
 ```
 
 ---

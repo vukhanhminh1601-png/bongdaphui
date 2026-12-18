@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import type { RankTier } from "@/core/types";
+import type { RankTier } from "@/shared/types";
 
 interface RankBallStyle {
   gradStart: string;

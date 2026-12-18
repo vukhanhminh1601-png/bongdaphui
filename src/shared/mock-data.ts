@@ -15,7 +15,7 @@ import type {
   SixPlayerStats,
   VenueRecord,
   VoteType,
-} from "@/core/types";
+} from "@/shared/types";
 
 export interface MockUser {
   id: string;

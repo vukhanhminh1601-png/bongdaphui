@@ -2,8 +2,8 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { ChevronDown, Shield } from "lucide-react";
-import { RANK_TIERS } from "@/core/elo";
-import type { RankTier } from "@/core/types";
+import { RANK_TIERS } from "@/features/rank-elo/elo";
+import type { RankTier } from "@/shared/types";
 import { RankBallIcon } from "./RankBallIcon";
 
 interface RankSelectDropdownProps {

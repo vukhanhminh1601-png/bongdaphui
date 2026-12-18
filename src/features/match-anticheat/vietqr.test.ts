@@ -3,7 +3,7 @@ import {
   buildVietQrUrl,
   calculateMatchFeeSplit,
   normalizeTransferText,
-} from "@/core/vietqr";
+} from "@/features/match-anticheat/vietqr";
 
 describe("Post-Match Fee Split & VietQR Engine", () => {
   it("splits 3-4-5 kèo accurately after match result (seed scenario: 800k, home wins 3-2)", () => {

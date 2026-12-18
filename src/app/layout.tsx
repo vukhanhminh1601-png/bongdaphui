@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { AppShell } from "@/components/layout/AppShell";
-import { AppStateProvider } from "@/lib/auth-context";
+import { AppShell } from "@/shared/AppShell";
+import { AppStateProvider } from "@/shared/auth-context";
 import "./globals.css";
 
 export const metadata: Metadata = {

@@ -4,7 +4,7 @@ import {
   calculateMatchElo,
   compressSeasonElo,
   getRankTier,
-} from "@/core/elo";
+} from "@/features/rank-elo/elo";
 
 describe("Elo Engine", () => {
   it("maps Elo points to the 6 Vietnam Phui Rank tiers accurately", () => {

@@ -8,9 +8,9 @@ import {
   evaluateLateCancellation,
   evaluateRankedEligibility,
   validateMatchVote,
-} from "@/core/anti-cheat";
-import { calculateMatchElo, DEFAULT_CLUB_ELO, getRankTier } from "@/core/elo";
-import { calculateOvr } from "@/core/player-stats";
+} from "@/features/match-anticheat/anti-cheat";
+import { calculateMatchElo, DEFAULT_CLUB_ELO, getRankTier } from "@/features/rank-elo/elo";
+import { calculateOvr } from "@/features/player-card/player-stats";
 import type {
   AppNotification,
   BookingPurpose,
@@ -27,9 +27,9 @@ import type {
   RsvpStatus,
   VenueRecord,
   VoteType,
-} from "@/core/types";
-import { checkPitchAvailability } from "@/core/venues";
-import { calculateMatchFeeSplit } from "@/core/vietqr";
+} from "@/shared/types";
+import { checkPitchAvailability } from "@/features/venues-booking/venues";
+import { calculateMatchFeeSplit } from "@/features/match-anticheat/vietqr";
 import {
   ACTIVE_SEASON_ID,
   INITIAL_ATTENDANCES,

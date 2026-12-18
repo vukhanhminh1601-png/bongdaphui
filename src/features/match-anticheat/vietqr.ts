@@ -1,4 +1,4 @@
-import type { CostSplitType } from "../types";
+import type { CostSplitType } from "@/shared/types";
 
 export interface CalculateMatchFeeSplitInput {
   totalPitchFee: number;

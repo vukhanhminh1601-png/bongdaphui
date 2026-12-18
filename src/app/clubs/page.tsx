@@ -19,11 +19,11 @@ import {
   Users,
   X,
 } from "lucide-react";
-import { RankBallIcon } from "@/components/rank/RankBallIcon";
-import { getRankTierMeta } from "@/core/elo";
-import type { GuestPositionNeed } from "@/core/types";
-import { useAppState } from "@/lib/auth-context";
-import { formatMatchDateTime, formatVnd } from "@/lib/mock-data";
+import { RankBallIcon } from "@/features/rank-elo/RankBallIcon";
+import { getRankTierMeta } from "@/features/rank-elo/elo";
+import type { GuestPositionNeed } from "@/shared/types";
+import { useAppState } from "@/shared/auth-context";
+import { formatMatchDateTime, formatVnd } from "@/shared/mock-data";
 
 const POSITION_NEEDS: { value: GuestPositionNeed; label: string }[] = [
   { value: "ANY", label: "Mọi vị trí (Lấp đủ đội)" },

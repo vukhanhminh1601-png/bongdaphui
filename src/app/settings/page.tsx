@@ -12,8 +12,8 @@ import {
   Trash2,
   UserCircle2,
 } from "lucide-react";
-import { useAppState } from "@/lib/auth-context";
-import { formatVnd, getInitials } from "@/lib/mock-data";
+import { useAppState } from "@/shared/auth-context";
+import { formatVnd, getInitials } from "@/shared/mock-data";
 
 export default function SettingsPage() {
   const {

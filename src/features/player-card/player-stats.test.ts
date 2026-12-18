@@ -4,7 +4,7 @@ import {
   calculateSixStats,
   clampStat,
   evaluateUnlockedBadges,
-} from "@/core/player-stats";
+} from "@/features/player-card/player-stats";
 
 describe("Player Card Stats & Badges Engine", () => {
   it("clamps all stats strictly within [40, 99]", () => {

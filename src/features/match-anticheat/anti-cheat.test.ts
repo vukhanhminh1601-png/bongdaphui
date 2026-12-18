@@ -8,7 +8,7 @@ import {
   isClubUnderLateCancelWarning,
   shouldAutoConfirmMatch,
   validateMatchVote,
-} from "@/core/anti-cheat";
+} from "@/features/match-anticheat/anti-cheat";
 
 const makeUsers = (prefix: string, count: number) =>
   Array.from({ length: count }, (_, i) => `${prefix}-${i + 1}`);

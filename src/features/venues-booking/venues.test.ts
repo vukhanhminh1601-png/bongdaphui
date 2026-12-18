@@ -4,12 +4,12 @@ import type {
   PitchPricingRuleRecord,
   PitchRecord,
   VenueRecord,
-} from "@/core/types";
+} from "@/shared/types";
 import {
   calculateDistanceKm,
   checkPitchAvailability,
   filterVenuesByRadius,
-} from "@/core/venues";
+} from "@/features/venues-booking/venues";
 
 const venues: VenueRecord[] = [
   {

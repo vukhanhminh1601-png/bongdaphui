@@ -13,8 +13,8 @@ import {
   UserX,
   Users,
 } from "lucide-react";
-import { useAppState } from "@/lib/auth-context";
-import { formatMatchDateTime } from "@/lib/mock-data";
+import { useAppState } from "@/shared/auth-context";
+import { formatMatchDateTime } from "@/shared/mock-data";
 
 export default function NotificationsPage() {
   const {

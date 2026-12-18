@@ -4,7 +4,7 @@ import type {
   PitchPricingRuleRecord,
   PitchRecord,
   VenueRecord,
-} from "../types";
+} from "@/shared/types";
 
 export const SUPPORTED_RADIUS_KM = [2, 3, 5, 10] as const;
 export type SupportedRadiusKm = (typeof SUPPORTED_RADIUS_KM)[number];

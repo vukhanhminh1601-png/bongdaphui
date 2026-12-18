@@ -19,9 +19,9 @@ import {
   Users,
   X,
 } from "lucide-react";
-import { RankBallIcon } from "@/components/rank/RankBallIcon";
-import { getRankTierMeta } from "@/core/elo";
-import { useAppState } from "@/lib/auth-context";
+import { RankBallIcon } from "@/features/rank-elo/RankBallIcon";
+import { getRankTierMeta } from "@/features/rank-elo/elo";
+import { useAppState } from "@/shared/auth-context";
 
 const PLAYER_NAV_ITEMS = [
   { href: "/", label: "Thẻ tôi", icon: CreditCard },

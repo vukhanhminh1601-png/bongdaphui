@@ -14,19 +14,19 @@ import {
   Swords,
   X,
 } from "lucide-react";
-import { RankBallIcon } from "@/components/rank/RankBallIcon";
-import { RankSelectDropdown } from "@/components/rank/RankSelectDropdown";
-import { isClubUnderLateCancelWarning } from "@/core/anti-cheat";
-import { getRankTierMeta } from "@/core/elo";
-import type { CostSplitType, RankTier } from "@/core/types";
-import { useAppState } from "@/lib/auth-context";
+import { RankBallIcon } from "@/features/rank-elo/RankBallIcon";
+import { RankSelectDropdown } from "@/features/rank-elo/RankSelectDropdown";
+import { isClubUnderLateCancelWarning } from "@/features/match-anticheat/anti-cheat";
+import { getRankTierMeta } from "@/features/rank-elo/elo";
+import type { CostSplitType, RankTier } from "@/shared/types";
+import { useAppState } from "@/shared/auth-context";
 import {
   COST_SPLIT_OPTIONS,
   formatMatchDateTime,
   formatVnd,
   getCostSplitDescription,
   getCostSplitLabel,
-} from "@/lib/mock-data";
+} from "@/shared/mock-data";
 
 const DISTRICTS = ["Tất cả", "Cầu Giấy", "Thanh Xuân", "Nam Từ Liêm"];
 

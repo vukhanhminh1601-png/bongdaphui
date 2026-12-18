@@ -2,16 +2,16 @@
 
 import React from "react";
 import { Award, Crown, ShieldCheck, Sparkles } from "lucide-react";
-import { RankBallIcon } from "@/components/rank/RankBallIcon";
-import { getRankTierMeta } from "@/core/elo";
-import { BADGE_CATALOG } from "@/core/player-stats";
-import type { CardStyleId, RankTier } from "@/core/types";
+import { RankBallIcon } from "@/features/rank-elo/RankBallIcon";
+import { getRankTierMeta } from "@/features/rank-elo/elo";
+import { BADGE_CATALOG } from "@/features/player-card/player-stats";
+import type { CardStyleId, RankTier } from "@/shared/types";
 import {
   getInitials,
   type MockClub,
   type MockPlayerStats,
   type MockUser,
-} from "@/lib/mock-data";
+} from "@/shared/mock-data";
 
 export interface FifaCardStyleDefinition {
   id: CardStyleId;

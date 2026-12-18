@@ -22,13 +22,13 @@ import {
   FIFA_CARD_STYLES,
   FifaPlayerCard,
   getDefaultCardStyleForTier,
-} from "@/components/player-card/FifaPlayerCard";
-import { StoryExporterModal } from "@/components/player-card/StoryExporterModal";
-import { RankBallIcon } from "@/components/rank/RankBallIcon";
-import { isClubUnderLateCancelWarning } from "@/core/anti-cheat";
-import { getRankTierMeta, RANK_TIERS } from "@/core/elo";
-import type { CardStyleId, RankTier } from "@/core/types";
-import { useAppState } from "@/lib/auth-context";
+} from "@/features/player-card/FifaPlayerCard";
+import { StoryExporterModal } from "@/features/player-card/StoryExporterModal";
+import { RankBallIcon } from "@/features/rank-elo/RankBallIcon";
+import { isClubUnderLateCancelWarning } from "@/features/match-anticheat/anti-cheat";
+import { getRankTierMeta, RANK_TIERS } from "@/features/rank-elo/elo";
+import type { CardStyleId, RankTier } from "@/shared/types";
+import { useAppState } from "@/shared/auth-context";
 
 export default function HomePage() {
   const {

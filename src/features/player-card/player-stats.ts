@@ -3,7 +3,7 @@ import type {
   PlayerPosition,
   SixPlayerStats,
   VoteType,
-} from "../types";
+} from "@/shared/types";
 
 export const STAT_MIN = 40;
 export const STAT_MAX = 99;

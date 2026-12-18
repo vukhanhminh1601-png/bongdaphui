@@ -20,18 +20,18 @@ import {
   UserPlus,
   UserX,
 } from "lucide-react";
-import { StoryExporterModal } from "@/components/player-card/StoryExporterModal";
-import { RankBallIcon } from "@/components/rank/RankBallIcon";
-import { evaluateRankedEligibility } from "@/core/anti-cheat";
-import { BADGE_CATALOG } from "@/core/player-stats";
-import type { GuestPositionNeed, VoteType } from "@/core/types";
-import { buildVietQrUrl, calculateMatchFeeSplit } from "@/core/vietqr";
-import { useAppState } from "@/lib/auth-context";
+import { StoryExporterModal } from "@/features/player-card/StoryExporterModal";
+import { RankBallIcon } from "@/features/rank-elo/RankBallIcon";
+import { evaluateRankedEligibility } from "@/features/match-anticheat/anti-cheat";
+import { BADGE_CATALOG } from "@/features/player-card/player-stats";
+import type { GuestPositionNeed, VoteType } from "@/shared/types";
+import { buildVietQrUrl, calculateMatchFeeSplit } from "@/features/match-anticheat/vietqr";
+import { useAppState } from "@/shared/auth-context";
 import {
   formatMatchDateTime,
   formatVnd,
   getCostSplitLabel,
-} from "@/lib/mock-data";
+} from "@/shared/mock-data";
 
 export default function MatchDetailPage({
   params,
